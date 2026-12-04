@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "mx9fko3o",
+      "username": "marco",
+      "password": "concho",
+      "openedDays": [
+        1,
+        2
+      ],
+      "createdAt": "2026-12-04T20:23:01.380Z"
+    },
+    {
+      "id": "mx9fmltm",
+      "username": "marco1",
+      "password": "marco1",
+      "role": "admin",
+      "openedDays": [],
+      "createdAt": "2026-12-04T20:24:31.738Z"
+    }
+  ]
+}

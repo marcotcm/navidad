@@ -1,0 +1,387 @@
+[
+  {
+    "dia": 1,
+    "tipo": "audio",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Una nota de voz  para comenzar diciembre y celebrar a mi casimero",
+    "data": {
+      "titulo": "un regalo especial para ti",
+      "subtitulo": "Presiona play para escuchar tu sorpresa",
+      "audio": "assets/audio-dia-1.mp3"
+    }
+  },
+  {
+    "dia": 2,
+    "tipo": "carrusel",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "eres lo mejor que me ha pasado y siempre soy feliz a tu lado eres lo mejor del mundo.",
+    "data": {
+      "titulo": "Momentos inolvidables a tu lado",
+      "intervaloMs": 2600,
+      "fotos": [
+        { "src": "assets/foto-1.jpg", "caption": "Momento especial 1" },
+        { "src": "assets/foto-2.jpg", "caption": "Momento especial 2" },
+        { "src": "assets/foto-3.jpg", "caption": "Momento especial 3" },
+        { "src": "assets/foto-4.jpg", "caption": "Momento especial 4" }
+      ]
+    }
+  },
+  {
+    "dia": 3,
+    "tipo": "carta",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Un sobre cerrado con mucho cariño; tócalo para abrirlo y leer el mensaje completo.",
+    "data": {
+      "titulo": "Mi amor",
+      "para": "Para ti.",
+      "mensaje": "Gracias por iluminar cada día con tu alegría, tu sonrisa y esa energía tan bonita. Que este diciembre esté lleno de momentos inolvidables, risas y muchísima magia juntos y muchos momentos mas para compartir. Te amo con todo mi corazón y siempre quiero que sepas lo especial que eres para mí. por eso una pagian solo para ti por bonita",
+      "firma": "Te amo con todo mi corazón",
+      "subfirma": "Por una vida juntos · Con cariño"
+    }
+  },
+  {
+    "dia": 4,
+    "tipo": "entradas",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Dos entradas misteriosas pensadas para compartir Tú y Yo. Voltéalas para descubrir el plan.",
+    "data": {
+      "titulo": "Noche de doriloco y cine en casa",
+      "fecha": "DIC · 2026",
+      "lugar": "en tu corazon mi amor",
+      "entradas": [
+        {
+          "persona": "TÚ",
+          "emoji": "🔺🧀",
+          "titulo": "Entrada VIP · Tú",
+          "texto": "Vale por dorilocos ilimitados y muchos besos."
+        },
+        {
+          "persona": "YO",
+          "emoji": "🔺🧀",
+          "titulo": "Entrada VIP · Yo",
+          "texto": "Vale por dorilocos ilimitados y muchos besos."
+        }
+      ]
+    }
+  },
+  {
+    "dia": 5,
+    "tipo": "cuestionario",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Un mini reto navideño de opción múltiple ",
+    "data": {
+      "titulo": "Quiz Mágico de Adviento",
+      "preguntas": [
+        {
+          "pregunta": "¿cual es nuestra comida favorita?",
+          "opciones": [
+            "Tacos",
+            "pizza",
+            "hamburguesa"
+          ],
+          "respuestaCorrecta": 0,
+          "mensajeExito": "tus favoritos mi corazon los tacos"
+        },
+        {
+          "pregunta": "¿Qué bebida combina mejor con nuestra comida favorita?",
+          "opciones": [
+            "coca cola",
+            "toddy",
+            "nesta"
+          ],
+          "respuestaCorrecta": 2,
+          "mensajeExito": "¡Sí! Un nestea nunca falla "
+        }
+      ]
+    }
+  },
+  {
+    "dia": 6,
+    "tipo": "raspado",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Pasa el dedo o la moneda sobre la tarjeta brillante para descubrir el premio oculto.",
+    "data": {
+      "titulo": "Raspa y Gana una Sorpresa",
+      "emoji": "🎁",
+      "instruccion": "Raspa con tu dedo o mouse para revelar la sorpresa",
+      "mensajeSorpresa": "¡Ganaste un deseo navideño cumplido a tu elección!"
+    }
+  },
+  {
+    "dia": 7,
+    "tipo": "audio",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "",
+    "data": {
+      "titulo": "Postal Navideña Mágica",
+      "mensaje": "Que la estrella más brillante de esta Navidad ilumine cada uno de tus sueños y nos regale mil motivos más para sonreír juntos.",
+      "firma": "Feliz Navidad anticipada 🎄✨"
+    }
+  },
+  {
+    "dia": 8,
+    "tipo": "audio",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Un audio más para acompañar tu día con buena vibra.",
+    "data": {
+      "titulo": "Melodía del Día 8",
+      "subtitulo": "Sube el volumen y disfruta",
+      "audio": "assets/audio-dia-8.mp3"
+    }
+  },
+  {
+    "dia": 9,
+    "tipo": "carrusel",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Otra colección de fotos dinámicas. Haz clic en una para verla grande.",
+    "data": {
+      "titulo": "Álbum del Día 9",
+      "intervaloMs": 2800,
+      "fotos": [
+        { "src": "assets/foto-5.jpg", "caption": "Recuerdo 5" },
+        { "src": "assets/foto-6.jpg", "caption": "Recuerdo 6" },
+        { "src": "assets/foto-7.jpg", "caption": "Recuerdo 7" }
+      ]
+    }
+  },
+  {
+    "dia": 10,
+    "tipo": "carta",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Mensaje secreto guardado especialmente para el día 10.",
+    "data": {
+      "titulo": "Mi persona favorita",
+      "para": "Para ti.",
+      "mensaje": "Hoy solo quería recordarte lo valiosa que eres y lo mucho que admiro tu creatividad, tu ternura y tu forma única de hacer especial cada momento.",
+      "firma": "Siempre contigo",
+      "subfirma": "Con todo mi amor"
+    }
+  },
+  {
+    "dia": 11,
+    "tipo": "entradas",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Dos nuevas entradas navideñas listas para canjear cuando tú quieras.",
+    "data": {
+      "titulo": "Concierto de Invierno & Postre",
+      "fecha": "DIC · 2026",
+      "lugar": "Salida Especial",
+      "entradas": [
+        {
+          "persona": "TÚ",
+          "emoji": "🍦",
+          "titulo": "Postre Favorito · Tú",
+          "texto": "Vale por tu helado, malteada o postre favorito sin excusas."
+        },
+        {
+          "persona": "YO",
+          "emoji": "🎶",
+          "titulo": "Paseo Musical · Yo",
+          "texto": "Vale por llevarte de paseo escuchando nuestra playlist favorita."
+        }
+      ]
+    }
+  },
+  {
+    "dia": 12,
+    "tipo": "cuestionario",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Demuestra cuánto sabes de tradiciones navideñas.",
+    "data": {
+      "titulo": "Trivia del Día 12",
+      "preguntas": [
+        {
+          "pregunta": "¿Cuántas casillas tiene un calendario de adviento tradicional?",
+          "opciones": ["12 días", "24 días", "31 días"],
+          "respuestaCorrecta": 1,
+          "mensajeExito": "¡Correcto! Del 1 al 24 de diciembre."
+        }
+      ]
+    }
+  },
+  {
+    "dia": 13,
+    "tipo": "raspado",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Raspa la lámina plateada rosa para ver qué premio te tocó hoy.",
+    "data": {
+      "titulo": "Sorpresa Oculta #13",
+      "emoji": "👑",
+      "instruccion": "Desliza sobre el área brillante",
+      "mensajeSorpresa": "¡Vale por un día de consentimiento total!"
+    }
+  },
+  {
+    "dia": 14,
+    "tipo": "audio",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Abre la tarjeta bajo el árbol navideño para leer la dedicatoria.",
+    "data": {
+      "titulo": "Tarjeta bajo el Árbol",
+      "mensaje": "Faltan solo 10 días para Navidad y cada momento contigo hace que la espera sea el mejor regalo.",
+      "firma": "Con magia navideña ⭐"
+    }
+  },
+  {
+    "dia": 15,
+    "tipo": "audio",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Audio sorpresa del día 15.",
+    "data": {
+      "titulo": "Audio Sorpresa #15",
+      "subtitulo": "Escucha este mensaje especial",
+      "audio": "assets/audio-dia-15.mp3"
+    }
+  },
+  {
+    "dia": 16,
+    "tipo": "carrusel",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Fotos especiales del día 16.",
+    "data": {
+      "titulo": "Instantes Únicos",
+      "intervaloMs": 2500,
+      "fotos": [
+        { "src": "assets/foto-8.jpg", "caption": "Instante 1" },
+        { "src": "assets/foto-9.jpg", "caption": "Instante 2" }
+      ]
+    }
+  },
+  {
+    "dia": 17,
+    "tipo": "carta",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Palabras lindas para la recta final de diciembre.",
+    "data": {
+      "titulo": "Eres mi luz",
+      "para": "Mi amor.",
+      "mensaje": "Nunca dejes de creer en la magia de los pequeños detalles. Lo mejor de cada año siempre es compartirlo a tu lado.",
+      "firma": "Te adoro",
+      "subfirma": "Por muchos diciembres más"
+    }
+  },
+  {
+    "dia": 18,
+    "tipo": "entradas",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Dos tickets especiales del día 18 para Tú y Yo.",
+    "data": {
+      "titulo": "Festival de Fin de Semana",
+      "fecha": "DIC · 2026",
+      "lugar": "Cita en Casa",
+      "entradas": [
+        {
+          "persona": "TÚ",
+          "emoji": "🍕",
+          "titulo": "Cena Especial · Tú",
+          "texto": "Vale por tu pizza o comida favorita preparada para ti."
+        },
+        {
+          "persona": "YO",
+          "emoji": "🎮",
+          "titulo": "Noche de Juegos · Yo",
+          "texto": "Vale por una noche completa jugando lo que tú elijas."
+        }
+      ]
+    }
+  },
+  {
+    "dia": 19,
+    "tipo": "cuestionario",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Pequeña pregunta divertida del día 19.",
+    "data": {
+      "titulo": "Reto Navideño #19",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué color hace que este calendario sea único?",
+          "opciones": ["Verde oscuro", "Rosa Barbie mágico", "Gris"],
+          "respuestaCorrecta": 1,
+          "mensajeExito": "¡Obvio! Todo se ve mejor en rosa Barbie."
+        }
+      ]
+    }
+  },
+  {
+    "dia": 20,
+    "tipo": "raspado",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "Raspa para revelar tu cupón del día 20.",
+    "data": {
+      "titulo": "Cupón Dorado Rosa",
+      "emoji": "🎀",
+      "instruccion": "Raspa aquí para descubrirlo",
+      "mensajeSorpresa": "¡Vale por un regalo sorpresa envuelto en rosa!"
+    }
+  },
+  {
+    "dia": 21,
+    "tipo": "escena_navidena",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Santa ya va en camino. Abre tu postal del día 21.",
+    "data": {
+      "titulo": "Postal de Solsticio",
+      "mensaje": "Que la paz y la alegría abracen cada rincón de tu hogar en estos días tan especiales.",
+      "firma": "Feliz Adviento 🎅"
+    }
+  },
+  {
+    "dia": 22,
+    "tipo": "audio",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Audio festivo para la víspera de Nochebuena.",
+    "data": {
+      "titulo": "Sonido de Navidad #22",
+      "subtitulo": "Dale play al espíritu navideño",
+      "audio": "assets/audio-dia-22.mp3"
+    }
+  },
+  {
+    "dia": 23,
+    "tipo": "carta",
+    "reclamable": false,
+    "reclamado": false,
+    "descripcion": "Carta previa a Nochebuena.",
+    "data": {
+      "titulo": "A un día de Navidad",
+      "para": "Mi persona favorita.",
+      "mensaje": "Mañana llega Nochebuena, pero el verdadero regalo ha sido compartir todo este camino contigo.",
+      "firma": "Con todo mi corazón",
+      "subfirma": "Siempre tuyo"
+    }
+  },
+  {
+    "dia": 24,
+    "tipo": "escena_navidena",
+    "reclamable": true,
+    "reclamado": false,
+    "descripcion": "¡Llegó el gran día 24! Abre la gran tarjeta final de Navidad y reclama tu regalo.",
+    "data": {
+      "titulo": "¡Feliz Nochebuena!",
+      "mensaje": "Llegaste al día 24. Gracias por abrir cada casilla y llenar este calendario de sonrisas. ¡Te deseo una Navidad tan brillante y hermosa como tú!",
+      "firma": "Con amor infinito 🎄💖🎅"
+    }
+  }
+]
