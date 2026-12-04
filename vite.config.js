@@ -336,7 +336,10 @@ export default defineConfig({
   plugins: [react(), jsonUsersApiPlugin()],
   server: {
     watch: {
-      ignored: ['**/data/**'],
+      ignored: (filePath) => {
+        const normalized = path.resolve(filePath)
+        return normalized === DB_PATH || normalized === CLAIMED_PATH
+      },
     },
   },
 })

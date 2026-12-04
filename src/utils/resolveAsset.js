@@ -3,8 +3,12 @@ const assetModules = import.meta.glob('../assets/*', {
   import: 'default',
 });
 
+const normalizedAssetModules = Object.fromEntries(
+  Object.entries(assetModules).map(([key, value]) => [key.toLowerCase(), value]),
+);
+
 /**
- * Resolves an asset path such as "assets/foto-1.jpg" or "foto-1.jpg"
+ * Resolves an asset path such as "assets/foto1.png" or "foto1.png"
  * against files inside src/assets/. Returns null if not added yet.
  */
 export function resolveAsset(assetPath) {
@@ -13,8 +17,12 @@ export function resolveAsset(assetPath) {
   }
 
   const fileName = assetPath.split('/').pop();
-  const targetKey = `../assets/${fileName}`;
-  return assetModules[targetKey] || null;
+  const exactKey = `../assets/${fileName}`;
+  if (assetModules[exactKey]) {
+    return assetModules[exactKey];
+  }
+
+  return normalizedAssetModules[exactKey.toLowerCase()] || null;
 }
 
 /**

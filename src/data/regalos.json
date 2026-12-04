@@ -21,10 +21,13 @@
       "titulo": "Momentos inolvidables a tu lado",
       "intervaloMs": 2600,
       "fotos": [
-        { "src": "assets/foto-1.jpg", "caption": "Momento especial 1" },
-        { "src": "assets/foto-2.jpg", "caption": "Momento especial 2" },
-        { "src": "assets/foto-3.jpg", "caption": "Momento especial 3" },
-        { "src": "assets/foto-4.jpg", "caption": "Momento especial 4" }
+        { "src": "assets/foto1.png", "caption": "Momento especial 1" },
+        { "src": "assets/foto2.png", "caption": "Momento especial 2" },
+        { "src": "assets/foto3.png", "caption": "Momento especial 3" },
+        { "src": "assets/foto4.png", "caption": "Momento especial 4" },
+        { "src": "assets/foto5.png", "caption": "Momento especial 5" },
+        { "src": "assets/foto6.png", "caption": "Momento especial 6" },
+        { "src": "assets/foto7.png", "caption": "Momento especial 7" }
       ]
     }
   },
