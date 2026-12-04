@@ -334,4 +334,9 @@ function jsonUsersApiPlugin() {
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), jsonUsersApiPlugin()],
+  server: {
+    watch: {
+      ignored: ['**/data/**'],
+    },
+  },
 })
